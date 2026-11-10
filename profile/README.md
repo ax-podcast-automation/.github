@@ -1,4 +1,4 @@
-# 둥실둥실 — AX Podcast Automation
+# AX Podcast Automation
 
 SW 쇼케이스 출품작. 한국어 뉴스 기사를 **앵커–리포터 대담 형식의 방송용 팟캐스트**로 자동 변환한다.
 
